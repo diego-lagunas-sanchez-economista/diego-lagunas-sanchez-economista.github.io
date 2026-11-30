@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- CAMBIA ESTO: aparece en la pestaña del navegador y en Google -->
 <title>Diego Lagunas Sánchez — Economista</title>
 <meta name="description" content="Portafolio de proyectos de economía y ciencia de datos de Diego Lagunas.">
 <style>
@@ -71,40 +70,33 @@
 <div class="envoltura">
 
   <header>
-    <!-- CAMBIA ESTO: la primera letra de tu nombre, en mayúscula -->
     <div class="avatar" data-inicial="D"></div>
-    <!-- ¿Prefieres una foto? Sube el archivo a tu repositorio con el botón
-         "Add file > Upload files" y sustituye la línea de arriba por ésta:
-         <div class="avatar"><img src="foto.jpg" alt="Foto de perfil"></div>  -->
 
-    <!-- CAMBIA ESTO: tu nombre completo -->
     <h1>Diego Iván Lagunas Sánchez</h1>
-    <!-- CAMBIA ESTO: tu título profesional. Ej.: "Socióloga y analista de datos" -->
-    <p class="rol">Ciencia de Datos · Economía  UNAM</p>
-    <!-- CAMBIA ESTO: dos o tres oraciones sobre ti -->
+    <p class="rol">Ciencia de Datos · Economía UNAM</p>
+    <!-- PERSONALIZA ESTE PÁRRAFO CON TU BIOGRAFÍA -->
     <p class="bio">
-      Escribe aquí dos o tres oraciones sobre ti: tu formación, en qué área trabajas y qué tipo de
-      problemas te interesan. Sé concreto — "analizo datos de movilidad urbana" dice mucho más que
-      "me apasionan los datos".
+      Economista enfocado en análisis cuantitativo, econometría y ciencia de datos aplicada.
+      Desarrollo modelos estadísticos y flujos de análisis en R y Python para evaluar mercados,
+      indicadores financieros y problemas de política económica.
     </p>
 
-    <!-- CAMBIA ESTO: tu correo y tus perfiles. Borra el que no uses -->
     <div class="enlaces">
+      <!-- CAMBIA TU CORREO Y TU USUARIO DE LINKEDIN -->
       <a href="mailto:tucorreo@ejemplo.com">Correo</a>
-      <a href="https://github.com/TU_USUARIO">GitHub</a>
-      <a href="https://www.linkedin.com/in/TU_USUARIO/">LinkedIn</a>
+      <a href="https://github.com/diego-lagunas-sanchez-economista" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/TU_USUARIO/" target="_blank">LinkedIn</a>
     </div>
   </header>
 
-  <h2>Proyectos</h2>
+  <h2>Proyectos y Modelos</h2>
 
-  <!-- CAMBIA ESTO: la URL de TU app de Streamlit de la sesión 11 -->
-  <a class="tarjeta" href="https://TU-APP.streamlit.app">
+  <!-- Si ya tienes publicada tu app de Streamlit, descomenta este bloque y pon su URL:
+  <a class="tarjeta" href="https://TU-APP.streamlit.app" target="_blank">
     <h3>Asistente conversacional sobre documentos (RAG)</h3>
     <p>
       Aplicación web que responde preguntas sobre un corpus propio: recupera los fragmentos
-      relevantes y se los entrega a un modelo de lenguaje, que responde citando la fuente y admite
-      cuando no tiene la información.
+      relevantes y se los entrega a un modelo de lenguaje, que responde citando la fuente.
     </p>
     <div class="etiquetas">
       <span class="etiqueta">Python</span>
@@ -113,29 +105,174 @@
       <span class="etiqueta">LLM</span>
     </div>
   </a>
+  -->
 
-  <!-- CAMBIA ESTO: tu segundo proyecto (título, descripción, enlace y etiquetas).
-       Si aún no tienes un segundo proyecto, borra esta tarjeta completa,
-       desde <a class="tarjeta" hasta su </a> -->
-  <a class="tarjeta" href="#">
-    <h3>Título de tu segundo proyecto</h3>
+  <a class="tarjeta" href="proyectos/m4_t1_rentas_departamentos.html" target="_blank">
+    <h3>Modelado econométrico de rentas de departamentos</h3>
     <p>
-      Qué problema resolviste, con qué datos y a qué conclusión llegaste. Una buena descripción
-      menciona el resultado, no solo la técnica: "identifiqué tres perfiles de consumo que explican
-      el 60% de la variación" pesa más que "apliqué K-means".
+      Estimación de un modelo de regresión lineal para explicar los precios de renta, incluyendo
+      pruebas de diagnóstico econométrico, evaluación entrenamiento-prueba y escenarios de predicción.
     </p>
     <div class="etiquetas">
-      <span class="etiqueta">Regresión</span>
-      <span class="etiqueta">scikit-learn</span>
+      <span class="etiqueta">R</span>
+      <span class="etiqueta">R Markdown</span>
+      <span class="etiqueta">Regresión Lineal</span>
+      <span class="etiqueta">Econometría</span>
     </div>
   </a>
 
-  <!-- CAMBIA ESTO: tu tercer proyecto, o borra esta tarjeta completa -->
-  <a class="tarjeta" href="#">
-    <h3>Título de tu tercer proyecto</h3>
-    <p>Descripción breve. Puedes enlazar a un notebook de tu repositorio de GitHub.</p>
+  <a class="tarjeta" href="proyectos/m4p2_modelo_logistico.html" target="_blank">
+    <h3>Clasificación binaria mediante regresión logística</h3>
+    <p>
+      Construcción y evaluación de un modelo logit para estimar probabilidades de ocurrencia,
+      analizando razones de momios (odds ratios) y capacidad predictiva.
+    </p>
     <div class="etiquetas">
-      <span class="etiqueta">Análisis de texto</span>
+      <span class="etiqueta">R</span>
+      <span class="etiqueta">Modelo Logístico</span>
+      <span class="etiqueta">Clasificación</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="proyectos/m4p3_clustering_kmeans_en_RMD_y_Python.html" target="_blank">
+    <h3>Segmentación de datos con Clustering K-Means (R y Python)</h3>
+    <p>
+      Implementación comparativa de aprendizaje no supervisado mediante K-Means integrando flujos
+      de trabajo en R Markdown y Python para identificar perfiles y grupos homogéneos.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">R</span>
+      <span class="etiqueta">Python</span>
+      <span class="etiqueta">K-Means</span>
+      <span class="etiqueta">Clustering</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="https://github.com/diego-lagunas-sanchez-economista/diego-lagunas-sanchez-economista.github.io/blob/main/proyectos/analisis_de_texto_n_gramas.ipynb" target="_blank">
+    <h3>Procesamiento de lenguaje natural y análisis de n-gramas</h3>
+    <p>
+      Limpieza textual con expresiones regulares, tokenización y extracción de frecuencias de
+      bigramas y n-gramas para identificar patrones semánticos en corpus de texto.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">Python</span>
+      <span class="etiqueta">NLP</span>
+      <span class="etiqueta">N-gramas</span>
+      <span class="etiqueta">Jupyter</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="proyectos/m1_modelo_simple_gasto_militar.html" target="_blank">
+    <h3>Análisis cuantitativo del gasto militar</h3>
+    <p>
+      Exploración estadística y modelado econométrico inicial sobre el comportamiento del gasto
+      militar utilizando herramientas de análisis reproducible en R.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">R</span>
+      <span class="etiqueta">Economía</span>
+      <span class="etiqueta">R Markdown</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="proyectos/m1p2_cotizaciones_bolsa_en_RStudio.html" target="_blank">
+    <h3>Análisis de cotizaciones bursátiles en RStudio</h3>
+    <p>
+      Procesamiento de series financieras, cálculo de rendimientos y análisis descriptivo de
+      cotizaciones en bolsa mediante R.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">R</span>
+      <span class="etiqueta">Finanzas</span>
+      <span class="etiqueta">Series Financieras</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="proyectos/m1p3_modelo_regresion_lineal_simple.html" target="_blank">
+    <h3>Modelo de regresión lineal simple</h3>
+    <p>
+      Estimación por Mínimos Cuadrados Ordinarios (MCO), interpretación de elasticidades y
+      pendientes, y validación de supuestos básicos en R.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">R</span>
+      <span class="etiqueta">MCO</span>
+      <span class="etiqueta">Regresión</span>
+    </div>
+  </a>
+
+  <h2>Prácticas y Notas Técnicas</h2>
+
+  <a class="tarjeta" href="proyectos/20260724_M4_Práctica_1.pdf" target="_blank">
+    <h3>Práctica 1 — Módulo IV (Reporte en PDF)</h3>
+    <p>
+      Desarrollo práctico y resultados documentados correspondientes al módulo de modelado
+      estadístico y aprendizaje automático del diplomado.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">PDF</span>
+      <span class="etiqueta">Módulo IV</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="proyectos/20260807_M4_Práctica3.pdf" target="_blank">
+    <h3>Práctica 3 — Módulo IV (Reporte en PDF)</h3>
+    <p>
+      Resolución de ejercicios aplicados y análisis de resultados del Módulo IV en formato de
+      reporte ejecutivo.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">PDF</span>
+      <span class="etiqueta">Módulo IV</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="proyectos/m4p1_analisis_de_Python_en_RStudio.html" target="_blank">
+    <h3>Interoperabilidad: ejecución de Python desde RStudio</h3>
+    <p>
+      Flujo de trabajo híbrido combinando bloques de código en Python dentro de documentos R
+      Markdown en el entorno de RStudio.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">RStudio</span>
+      <span class="etiqueta">Python</span>
+      <span class="etiqueta">R Markdown</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="https://github.com/diego-lagunas-sanchez-economista/diego-lagunas-sanchez-economista.github.io/blob/main/proyectos/graficos_con_Python.ipynb" target="_blank">
+    <h3>Visualización de datos con Python</h3>
+    <p>
+      Notebook con implementación de gráficos estadísticos y personalización visual de distribuciones
+      y relaciones entre variables.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">Python</span>
+      <span class="etiqueta">Visualización</span>
+      <span class="etiqueta">Jupyter</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="https://github.com/diego-lagunas-sanchez-economista/diego-lagunas-sanchez-economista.github.io/blob/main/proyectos/notas_sobre_graficos_en_Python.ipynb" target="_blank">
+    <h3>Notas técnicas sobre librerías gráficas en Python</h3>
+    <p>
+      Apuntes de referencia sobre parámetros, formatos y buenas prácticas para construir
+      visualizaciones claras en Python.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">Python</span>
+      <span class="etiqueta">Apuntes</span>
+    </div>
+  </a>
+
+  <a class="tarjeta" href="proyectos/m1p1_basicos_RStudio.html" target="_blank">
+    <h3>Fundamentos de programación y estructuras en RStudio</h3>
+    <p>
+      Manipulación inicial de objetos, vectores, data frames y operaciones base en el entorno de R.
+    </p>
+    <div class="etiquetas">
+      <span class="etiqueta">R</span>
+      <span class="etiqueta">Fundamentos</span>
     </div>
   </a>
 
@@ -151,9 +288,8 @@
 
   <footer>
     Hecho con HTML y publicado con
-    <a href="https://pages.github.com/">GitHub Pages</a>.
-    <!-- CAMBIA ESTO: la fecha en que actualices tu página -->
-    Última actualización: septiembre de 2026.
+    <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+    Última actualización: noviembre de 2026.
   </footer>
 
 </div>
